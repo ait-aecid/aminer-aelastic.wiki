@@ -1,0 +1,1 @@
+Check out the [aelastic wiki page](https://github.com/ait-aecid/logdata-anomaly-miner/wiki/Importing-logs-via-ElasticSearch-interface) in the logdata-anomaly-miner repository for a demonstration on how to connect the aminer to ElasticSearch using aelastic.
